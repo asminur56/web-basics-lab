@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Page-1" id="SRaWX3NKX3Qj6uNIphNC">
+    <mxGraphModel dx="1016" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;flipV=1;legacyAnchorPoints=0;flipH=1;gradientColor=none;" value="&lt;strong&gt;1. User enters website address&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="60" width="176" x="354" as="geometry" />
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2" as="geometry">
+            <Array as="points">
+              <mxPoint x="442" y="80" />
+            </Array>
+            <mxPoint x="442" y="60" as="sourcePoint" />
+            <mxPoint x="442" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-5" edge="1" parent="1" source="nb_ktPDHHwvjV5NaHAuh-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;flowAnimation=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nb_ktPDHHwvjV5NaHAuh-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="442" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;&lt;strong&gt;2. Browser finds the server&lt;/strong&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="176" x="354" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;&lt;strong&gt;3. Browser sends a request&lt;/strong&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="176" x="354" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;&lt;strong&gt;4. Server sends HTML and CSS&lt;/strong&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="170" x="360" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4761" as="geometry">
+            <Array as="points">
+              <mxPoint x="442" y="280" />
+            </Array>
+            <mxPoint x="442" y="280" as="sourcePoint" />
+            <mxPoint x="442" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;&lt;strong&gt;5. Browser builds the DOM&lt;/strong&gt;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="176" x="360" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="nb_ktPDHHwvjV5NaHAuh-14" edge="1" parent="1" source="nb_ktPDHHwvjV5NaHAuh-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2" as="geometry">
+            <Array as="points">
+              <mxPoint x="445" y="430" />
+            </Array>
+            <mxPoint x="445" y="390" as="sourcePoint" />
+            <mxPoint x="445" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uRaeHYY1Hnq3aSpC9m_Y" name="Page-2">
+    <mxGraphModel dx="1030" dy="562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EX2EF_94a-4m2Wl0PVBC-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;align=center;" value="&lt;h2&gt;&lt;strong&gt;Front-end&lt;/strong&gt;&lt;/h2&gt;&lt;ol start=&quot;1&quot;&gt;&lt;li&gt;&lt;p style=&quot;text-align: left;&quot;&gt;Homepage design&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: left;&quot;&gt;Student registration form&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: left;&quot;&gt;Course information page&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: left;&quot;&gt;Enquiry form&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p style=&quot;text-align: left;&quot;&gt;Login page&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="100" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="EX2EF_94a-4m2Wl0PVBC-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;br&gt;&lt;h2&gt;&lt;span&gt;&lt;strong&gt;Back-end&lt;/strong&gt;&lt;/span&gt;&lt;/h2&gt;&lt;ol start=&quot;1&quot;&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span&gt;Student records&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span&gt;User authentication&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span&gt;Payment processing&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span&gt;Attendance database&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;li&gt;&lt;div&gt;&lt;div&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span&gt;Examination results storage&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/li&gt;&lt;/ol&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="480" y="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
